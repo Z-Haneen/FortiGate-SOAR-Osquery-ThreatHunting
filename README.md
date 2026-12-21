@@ -68,3 +68,5 @@ Near-Zero MTTR: Replaced manual log review and IP blocking with automated playbo
 
 Defense-in-Depth: Combined perimeter firewall quarantine with granular endpoint visibility.
 
+### 📸 Evidence & Lab Screenshots
+![FortiGate Quarantine Dashboard](screenshots/quarantine-dashboard.png)
