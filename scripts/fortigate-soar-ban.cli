@@ -1,0 +1,5 @@
+# FortiGate SOAR Automation Action Script
+# Trigger: System Event Log - Admin login failed
+# Purpose: Dynamically extract attacker source IP and isolate for 3600 seconds (1 hour)
+
+diagnose ip quarantine add src4 %%log.srcip%% 3600 admin
