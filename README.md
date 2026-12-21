@@ -1,5 +1,3 @@
-# FortiGate-SOAR-Osquery-ThreatHunting
-End-to-end SOC Incident Response lab integrating FortiGate NGFW automated brute-force containment (SOAR) and Linux endpoint threat hunting using Osquery SQL.(soc fortinet project)
 # 🛡️ Automated SOC Incident Response & Endpoint Threat Hunting Lab
 
 ![FortiGate](https://img.shields.io/badge/FortiGate-NGFW%20v7.4-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
